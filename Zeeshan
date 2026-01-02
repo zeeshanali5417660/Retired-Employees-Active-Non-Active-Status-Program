@@ -1,0 +1,41 @@
+//Retired Employees Active / Non-Active Status Program in C#//
+using System;      //This line imports the System library, which is required to use input and output functions like Console.WriteLine().
+
+class Program      //Every C# program runs inside a class. Program is the name of the class.
+{
+    static void Main()    //The Main() method is the starting point of the program. Execution of the program begins from this method.
+    {
+        string name1 = "Muhammad Arif"; 	// Employee 1
+        bool isAlive1 = true; 
+        string name2 = "Muhammad Haroon Rashid";		// Employee 2
+        bool isAlive2 = false; 
+        string name3 = "Muhammad Aqeel";	// Employee 3
+        bool isAlive3 = true;
+//Each employee has separate data.
+
+        Console.WriteLine("---- Retired Employees Status ----\n");
+
+        ShowStatus(name1, isAlive1);
+        ShowStatus(name2, isAlive2);
+        ShowStatus(name3, isAlive3);
+        Console.ReadLine();
+//This function call sends the employee’s name and life status to another method for checking.
+    }
+    static void ShowStatus(string name, bool isAlive)
+//The static keyword is used because the Main() method is also static.
+    {
+        string status;
+        if (isAlive)
+            status = "Active";
+        else
+            status = "Non-Active";
+//If the employee is alive, the status is set to Active. If the employee is not alive, the status is set to Non-Active.
+
+        Console.WriteLine("Name: " + name);
+        Console.WriteLine("Status: " + status);
+//This displays the employee’s name and current status on the screen.
+        Console.WriteLine();
+    }
+}
+                                                              //Final Summary
+This program uses boolean variables and if-else conditions to determine whether each retired employee is active or non-active and then displays the result.
